@@ -1,6 +1,6 @@
 PROJECT(APTO CXX)
 
-CMAKE_MINIMUM_REQUIRED(VERSION 2.6)
+CMAKE_MINIMUM_REQUIRED(VERSION 3.5)
 
 # A CMake Policy involving the use of shared libraries on OS X
 # was introduced.  To avoid a warning, we must explicitly state
@@ -46,10 +46,10 @@ IF(UNIX)
     "-Os -DNDEBUG"
     CACHE STRING "Flags used by the compiler during release minsize builds." FORCE)
   SET(CMAKE_CXX_FLAGS_RELWITHDEBINFO
-     "-O${MAX_OPT} -g -DDEBUG"
+     "${MAX_OPT} -g -DDEBUG"
     CACHE STRING "Flags used by the compiler during release builds." FORCE)
   SET(CMAKE_CXX_FLAGS_RELEASE
-     "-O${MAX_OPT} -DNDEBUG"
+     "${MAX_OPT} -DNDEBUG"
     CACHE STRING "Flags used by the compiler during release builds." FORCE)
 ENDIF(UNIX)
 

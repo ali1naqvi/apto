@@ -35,5 +35,6 @@
 #include "apto/scheduler/Probabilistic.h"
 #include "apto/scheduler/ProbabilisticIntegrated.h"
 #include "apto/scheduler/RoundRobin.h"
+#include "apto/scheduler/ShuffledRoundRobin.h"
 
 #endif
