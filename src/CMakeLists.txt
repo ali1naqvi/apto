@@ -33,6 +33,7 @@ SET(SCHEDULER_SOURCES
   ${SCHEDULER_DIR}/Probabilistic.cc
   ${SCHEDULER_DIR}/ProbabilisticIntegrated.cc
   ${SCHEDULER_DIR}/RoundRobin.cc
+  ${SCHEDULER_DIR}/ShuffledRoundRobin.cc
 )
 SOURCE_GROUP(src\\scheduler FILES ${SCHEDULER_SOURCES})
 LIST(APPEND APTO_CORE_SOURCES ${SCHEDULER_SOURCES})
